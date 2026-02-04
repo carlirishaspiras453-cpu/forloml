@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Be My Valentine 💘</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background: #ffe6f0;
+        }
+        h1 {
+            color: #ff3366;
+        }
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .yes {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .no {
+            background-color: #f44336;
+            color: white;
+        }
+        #message {
+            margin-top: 30px;
+            font-size: 22px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💌 Will you be my Valentine? 💌</h1>
+    
+    <button class="yes" onclick="sayYes()">Yes 💖</button>
+    <button class="no" onclick="sayNo()">No 💔</button>
+
+    <div id="message"></div>
+
+    <script>
+        let step = 0;
+        const offers = [
+            "Okay... If you say no, I'll buy you ice cream 🍦",
+            "Still no? I'll buy you empanada 🥟",
+            "Wow okay... I'll buy you make up 💄",
+            "Last offer... I'll buy you fruits 🍓🍎",
+            "I'll take you on a date 🍽️",
+            "I'll post you on my story 😌",
+            "I'll give you unlimited hugs 🤗",
+            "SAY YES ALREADY 😭❤️"
+        ];
+
+        function sayNo() {
+            if (step < offers.length) {
+                document.getElementById("message").innerText = offers[step];
+                step++;
+            } else {
+                document.getElementById("message").innerText =
+                    "No choice na... you're my Valentine anyway 😏💖";
+            }
+        }
+
+        function sayYes() {
+            document.getElementById("message").innerHTML =
+                "YAY!! SHE SAID YES 💖💖💖<br>Happy Valentine's Day, my love! 🌹";
+        }
+    </script>
+
+</body>
+</html>3
